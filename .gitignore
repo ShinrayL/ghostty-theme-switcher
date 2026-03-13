@@ -35,6 +35,10 @@ Temporary Items
 /tmp/
 *.log
 
+# Temporary files
+*.tmp
+install_log.txt
+
 # User specific cache (optional - users may want to keep their history)
 # Uncomment if you don't want to include cache files in the repo
 # .cache/

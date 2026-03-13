@@ -14,13 +14,33 @@
 
 ## 安装
 
-### 依赖
+### 一键安装（推荐）
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ShinrayL/ghostty-theme-switcher/main/install.sh | bash
+```
+
+或
+
+```bash
+wget -qO- https://raw.githubusercontent.com/ShinrayL/ghostty-theme-switcher/main/install.sh | bash
+```
+
+一键安装脚本会自动：
+- 检测操作系统（macOS/Linux）
+- 检测并安装缺失的依赖（fzf、Ghostty）
+- 下载并安装 gstheme 到 `~/.local/bin`
+- 自动配置 PATH（可选）
+
+### 手动安装
+
+#### 依赖
 
 ```bash
 brew install fzf
 ```
 
-### 安装
+#### 安装
 
 ```bash
 chmod +x ghostty-theme-switcher.sh
